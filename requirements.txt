@@ -1,0 +1,4 @@
+discord.py-self
+requests
+litecoin-utils
+curl_cffi
